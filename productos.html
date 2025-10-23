@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos - Mochilas Deportivas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo-container">
+        <a href="index.html" class="logo-link">
+          <img src="img/logoziur.png" alt="Logo Ziur" class="logo">
+        </a>
+      </div>
+
+      <!-- Botón hamburguesa -->
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="promociones.html">Promociones</a></li>
+
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="section">
+      <h2>Nuestros Productos</h2>
+      <div class="productos-grid">
+        <div class="card">
+          <img src="img/mochila1.jpg" alt="Mochila fútbol">
+          <h3>Mochila Fútbol</h3>
+          <p>Diseñada para tu equipo, con escudo y colores personalizados.</p>
+        </div>
+        <div class="card">
+          <img src="img/bolso.png" alt="Bolso deportivo">
+          <h3>Bolso Deportivo</h3>
+          <p>Ideal para entrenamientos, viajes y actividades deportivas.</p>
+        </div>
+        <div class="card">
+          <img src="img/mochila2.png" alt="Mochila personalizada">
+          <h3>Mochila Personalizada</h3>
+          <p>Hecha a medida para tu club, escuela o grupo deportivo.</p>
+        </div>
+        <div class="card">
+          <img src="img/mochila3.png" alt="Mochila fútbol">
+          <h3>Mochila Fútbol</h3>
+          <p>Práctica, resistente y con identidad 100% personalizada.</p>
+        </div>
+        <div class="card">
+          <img src="img/mochila4.png" alt="Mochila fútbol">
+          <h3>Mochila Fútbol</h3>
+          <p>Perfecta para el día a día, con estilo moderno y tu logo exclusivo.</p>
+        </div>
+        <div class="card">
+          <img src="img/mochila6.png" alt="Mochila fútbol">
+          <h3>Mochila Fútbol</h3>
+          <p>Amplia, liviana y con identidad propia para llevar siempre a tu equipo.</p>
+        </div>
+        <div class="card">
+          <img src="img/mochila7.png" alt="Mochila fútbol">
+          <h3>Mochila Fútbol</h3>
+          <p>Comodidad y resistencia, ideal para entrenamientos intensos.</p>
+        </div>
+        <div class="card">
+          <img src="img/mochila8.jpg" alt="Mochila fútbol">
+          <h3>Mochila Fútbol</h3>
+          <p>Personalizada para tu escuela o instituto, con espacio amplio y diseño único</p>
+        </div>
+        <div class="card">
+          <img src="img/mochila9.jpg" alt="Mochila fútbol">
+          <h3>Mochila Fútbol</h3>
+          <p>Diseñada para deportistas, práctica y resistente.</p>
+        </div>
+        <div class="card">
+          <img src="img/mochila10.jpg" alt="Mochila fútbol">
+          <h3>Bolso Fútbol</h3>
+          <p>Grande y versátil, pensado para traslados largos con estilo único.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+</body>
+</html>
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  toggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+
+<footer class="footer">
+  <p>© 2025 Ziur Mochilas. Todos los derechos reservados.</p>
+</footer>

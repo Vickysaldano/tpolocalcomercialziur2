@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros - Mochilas Deportivas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo-container">
+        <a href="index.html" class="logo-link">
+          <img src="img/logoziur.png" alt="Logo Ziur" class="logo">
+        </a>
+      </div>
+
+      <!-- Botón hamburguesa -->
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="promociones.html">Promociones</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2>Nuestra Historia</h2>
+      <p>
+        Somos un local dentro de la galería especializado en mochilas deportivas y personalizadas. 
+        Desde nuestros inicios nos enfocamos en la calidad, el estilo y la practicidad de cada producto, 
+        acompañando a deportistas, estudiantes y viajeros en su día a día.
+      </p>
+      <p>
+        Nuestro compromiso es ofrecer mochilas únicas que representen la identidad de cada cliente, 
+        ya sea a través de colores, escudos o diseños exclusivos.
+      </p>
+    </section>
+  </main>
+
+</body>
+</html>
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  toggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+
+<footer class="footer">
+  <p>© 2025 Ziur Mochilas. Todos los derechos reservados.</p>
+</footer>

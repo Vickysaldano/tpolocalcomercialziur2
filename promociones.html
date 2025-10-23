@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promociones - ZIUR Mochilas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo-container">
+        <a href="index.html" class="logo-link">
+          <img src="img/logoziur.png" alt="Logo Ziur" class="logo">
+        </a>
+      </div>
+
+      <!-- Botón hamburguesa -->
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="promociones.html" class="active">Promociones</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero de Promociones -->
+    <section class="hero-promo">
+      <div class="hero-content">
+        <h1>💥 Nuestras Promos Deportivas</h1>
+        <p>Elegí tu oferta favorita y descubrí cuánto podés ahorrar en tu próxima mochila personalizada ZIUR.</p>
+      </div>
+    </section>
+
+    <!-- Sección de Promociones -->
+    <section class="section">
+      <h2>🏷️ Promociones Activas</h2>
+
+      <div class="promo-grid">
+        <div class="promo-card">
+          <img src="img/promo1.jpg" alt="Promo 50%">
+          <h3>50% en el segundo producto</h3>
+          <p>Llevá 2 mochilas y obtené un 50% de descuento en la segunda unidad.</p>
+        </div>
+
+        <div class="promo-card">
+          <img src="img/promo2.jpg" alt="Promo 3x2">
+          <h3>3x2 en productos seleccionados</h3>
+          <p>Pagá 2 y llevate 3 mochilas personalizadas. ¡Ideal para clubes o equipos!</p>
+        </div>
+
+        <div class="promo-card">
+          <img src="img/promo3.jpg" alt="Promo 10%">
+          <h3>10% en compras mayores a $30.000</h3>
+          <p>Perfecto para pedidos grandes o equipamiento para escuelitas deportivas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculadora de descuento -->
+    <section class="section">
+      <h2>🧮 Calculá tu descuento</h2>
+
+      <div class="promo-container">
+        <label for="precio">💰 Precio del producto ($):</label>
+        <input type="number" id="precio" placeholder="Ej: 15000">
+
+        <label for="cantidad">📦 Cantidad:</label>
+        <input type="number" id="cantidad" placeholder="Ej: 3">
+
+        <label for="promo">🎯 Seleccioná una promoción:</label>
+        <select id="promo">
+          <option value="0">-- Elegí una opción --</option>
+          <option value="50">Llevá 2 productos y obtené 50% en el segundo</option>
+          <option value="3x2">3x2 en productos seleccionados</option>
+          <option value="10">10% de descuento por compras mayores a $30.000</option>
+        </select>
+
+        <button id="calcular">Calcular Total</button>
+
+        <div class="resultado">
+          <h3>Resultado:</h3>
+          <p id="total-sin-descuento">Total sin descuento: $0</p>
+          <p id="descuento">Descuento: $0</p>
+          <p id="total-final">Total final: $0</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Ziur Mochilas. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    // Script del menú hamburguesa coherente con la otra página
+    const toggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+  <script src="promociones.js"></script>
+</body>
+</html>

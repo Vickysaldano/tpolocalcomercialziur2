@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ziur - Mochilas Personalizadas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+
+<header>
+  <nav class="navbar">
+    <div class="logo-container">
+      <a href="index.html" class="logo-link">
+        <img src="img/logoziur.png" alt="Logo Ziur" class="logo">
+      </a>
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="promociones.html" class="active">Promociones</a></li>
+
+    </ul>
+  </nav>
+</header>
+<main>
+<section id="contacto" class="contact-section">
+  <div class="contact-info">
+    <h2>📍 Ubicación y Contacto</h2>
+    <p><strong>Dirección:</strong> Local 25 - Galería Central, Villa Luzuriaga</p>
+    <p><strong>Teléfono:</strong> <a href="tel:+5491158123722">+54 9 11 5812 3722</a></p>
+    <p><strong>Email:</strong> <a href="mailto:ziurmochilas@gmail.com">ziurmochilas@gmail.com</a></p>
+  </div>
+
+  <div class="map-container">
+    <h3>🗺️ Mapa</h3>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.5080998297036!2d-58.582!3d-34.671!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc75e9d57a1a3%3A0xd0c89e153caae64a!2sVilla%20Luzuriaga!5e0!3m2!1ses!2sar!4v1700000000000"
+      width="100%" height="200"
+      style="border:0;" allowfullscreen loading="lazy">
+    </iframe>
+  </div>
+
+  <div class="contact-form">
+    <h2>📩 Contáctanos</h2>
+    <p>Completá el siguiente formulario para hacer tu pedido o consulta. Te responderemos a la brevedad.</p>
+
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  toggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+<footer class="footer">
+  <p>© 2025 Ziur Mochilas. Todos los derechos reservados.</p>
+</footer>
